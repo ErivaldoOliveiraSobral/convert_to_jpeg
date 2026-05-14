@@ -1,0 +1,10 @@
+.venv
+jpeg_converted
+
+*.dng
+*.dng:Zone.Identifier
+
+*.heic
+*.heic:Zone.Identifier
+
+.claude
